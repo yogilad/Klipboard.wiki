@@ -1,0 +1,1 @@
+[Welcome To Klipboard](https://github.com/yogilad/Klipboard/wiki/Welcome-to-Klipboard)
