@@ -6,7 +6,7 @@ You can choose to install Klipboard in two ways:
 * As a ready-to-run EXE file
 * As an installation
 
-### Ready-To-Run installtion
+### Ready-To-Run Installtion
 1. Download `Klipboard.zip`
 1. Unzip the directory and place it in your preferred location
 1. Open the directory and launch `Klipboard.exe`
@@ -22,7 +22,7 @@ You can choose to install Klipboard in two ways:
 * Click the menu item to go to the download page 
 * Follow the same instructions above matching your existing install mode
 
-## First Time Use
+## First Time Setup
 ### Setup the Kusto Cluster to Use
 1. Lunch the application
 1. Right click the application tray icon and choose the _Settings_ menu
@@ -39,3 +39,7 @@ If you wish Klipboard to start automatically when Windows starts, check the _Sta
 
 ![image](https://github.com/yogilad/Klipboard/assets/59868016/b48c7205-954d-4ef5-a18b-fe788abc4701)
 
+## You Are Ready to Go
+* Copy a file, a table from Excel or a web page, structured text data or free text data.
+* Right click the application tray icon
+* Paste the data you placed in the clipboard to any of the query or store options
