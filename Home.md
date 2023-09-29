@@ -1,4 +1,4 @@
-# Klipboard - Query Anything With Kusto 
+# Welcome to Klipboard
 
 ## A Clipboard Companion for Kusto
 Kilpboard aims to provide a simple and intuitive way for people to get insights on their data using KQL. Simply copy text, tables or files, then use Klipboard to unleash KQL's power on your data.
