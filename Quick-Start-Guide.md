@@ -43,3 +43,5 @@ If you wish Klipboard to start automatically when Windows starts, check the _Sta
 * Copy a file, a table from Excel or a web page, structured text data or free text data.
 * Right click the application tray icon
 * Paste the data you placed in the clipboard to any of the query or store options
+* The app will process the data you placed in the clipboard, then launch the chosen Query Editor to view the result
+* Any errors or notifications will appear in the Windows notification tray
