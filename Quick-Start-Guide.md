@@ -6,6 +6,12 @@ You can choose to install Klipboard in two ways:
 * As a ready-to-run EXE file
 * As an installation
 
+> Note!
+>
+> The application is currently not signed. When you install or run it for the first time you will see a notification about the publisher not being recognized. You can dismiss this message and continue.
+>
+> Klipborad is an open source utility. If you have concerns about the security of the application, feel free to compile the source code yourself.
+
 ### Ready-To-Run Installtion
 1. Download `Klipboard.zip`
 1. Unzip the directory and place it in your preferred location
@@ -21,6 +27,15 @@ You can choose to install Klipboard in two ways:
 * If there's a new version, a notice will show up in Klipboard's tray icon menu
 * Click the menu item to go to the download page 
 * Follow the same instructions above matching your existing install mode
+
+> Note! 
+>
+> Setup is implemented using Microsoft ClickOnce published to a local directory. It may fail if the setup is triggered from a location different then the one originally used to install the program.
+> 
+> If you run into an error message as shown below, the quickest solution to resolve this is to uninstall the application and reinstall it. 
+> The configuration file saving Klipboard settings will not be reset by this workaround.
+>
+> ![image](https://github.com/yogilad/Klipboard/assets/59868016/8d256af3-2dc7-4c9a-8600-26d5319e1370)
 
 ## First Time Setup
 ### Setup the Kusto Cluster to Use
