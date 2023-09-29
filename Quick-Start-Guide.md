@@ -37,7 +37,7 @@ You can choose to install Klipboard in two ways:
 >
 > ![image](https://github.com/yogilad/Klipboard/assets/59868016/8d256af3-2dc7-4c9a-8600-26d5319e1370)
 
-## First Time Setup
+## When Using For the First Time
 ### Setup the Kusto Cluster to Use
 1. Lunch the application
 1. Right click the application tray icon and choose the _Settings_ menu
@@ -46,7 +46,8 @@ You can choose to install Klipboard in two ways:
 1. Click the _Add_ button
 
 ### Setup the Default Query Editor
-The default query editor is [Kusto Web Explorer](https://dataexplorer.azure.com/)
+The default query editor is [Kusto Web Explorer](https://dataexplorer.azure.com/).
+
 If you wish to use Kusto Explorer Desktop Application, choose the _Desktop_ option in _'Query Editor'_ drop down
 
 ### Auto Start
