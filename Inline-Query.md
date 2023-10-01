@@ -1,5 +1,3 @@
-# Paste to Inline Query
-
 The Inline Query quick action converts the clipboard input into a [KQL datatable](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/datatableoperator?pivots=azuredataexplorer) and invokes a query on the resulting table.
 
 The input is expected to be tabular in nature, e.g. a CSV file or text data, or a table copied from Excel.
@@ -16,7 +14,7 @@ The input is expected to be tabular in nature, e.g. a CSV file or text data, or 
 > * Web page tables can be represented in mutliple ways, so parsing may not always succeed.
 > * Parsing may also fail if amount of columns in all rows is not the same.
 
-### Querying a Table from HTML
+## Querying a Table from HTML
 Give the below sample a try! 
 
 |Date|High|Low|
@@ -51,7 +49,7 @@ Klipboard
 
 * Try selecting the last row partially. This will result in a failure notification.
 
-### Querying a Table from CSV Text
+## Querying a Table from CSV Text
 
 * Use the copy button at the top right corner of the below text-box to copy the CSV data, then past it to an inline query.
 * Try copying a few lines without the header row.
@@ -71,11 +69,11 @@ Klipboard
 "CMT","2014-12-12T01:10:12Z","2014-12-12T01:10:45Z","1","0.1","-73.961684","40.714391","1","N","-73.961204","40.715559","CRD","2.5","0.5","0.5","1.05","0","4.55"
 ```
 
-### Querying a table from a CSV file 
+## Querying a Table from a CSV File
 * Download the [nyc_taxi.csv]() file from [SampleData]() folder in this Repository.
 * Copy the file, then paste it to an inline query. 
 
-### Querying a table from Excel
+## Querying a Table from Excel
 * Download the [nyc_taxi.csv]() file from [SampleData]() folder in this Repository. 
 * Open the file using Excel
 * Press CTRL+A to select the entire sheet, press CTRL+C to copy it, then paste it to an inline query.
