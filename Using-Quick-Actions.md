@@ -33,6 +33,13 @@ If you wish to add a new cluster, do so from _Settings_.
 The Inline Query quick action converts the clipboard input into a [KQL datatable](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/datatableoperator?pivots=azuredataexplorer) and invokes a query on the resulting table.
 
 The input is expected to be tabular in nature, e.g. a CSV file or text data, or a table copied from Excel.
+
+> Note!
+>
+> Inline query size is limited to a few dozen KBs of data due to the limitations of the OS on URL size. If the size of the input data is too big or it does not compress well, the query may fail.
+>
+> External Data Query allows bypassing this size limitation in some cases.
+
 > Note!
 > 
 > * Parsing tables copied from other office applications such as Word or Outlook may fail if the table cells contain tabs or newline characters (which is the case more often then not).
