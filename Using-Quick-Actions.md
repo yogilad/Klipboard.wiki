@@ -25,7 +25,7 @@ Klipboard offers 4 quick actions to use:
 
 |Name|Action|Pros|Cons|
 |---|---|---|---|
-|[Inline Query]()||||
-|[Inline Free Text Query]()||||
-|[External Data Query]()||||
-|[Temporary Table Query]()||||
+|[Inline Query]()|Invoke a datatable query on one small file or 60KB of clipboard data structured as a table|Column name tolerant; Value Format tolerant|Size limits; Verbose result|
+|[Inline Free Text Query]()|Invoke a query on one small file or 60KB of clipboard containing unstructured text|Convenient on small data sets; Allows in-query parsing using KQL|Size limits; Verbose result|
+|[External Data Query]()|Upload clipboard tabular data , free text or a single file to a blob and invoke a an external data query on it|No Size restriction|Single File; Parsing is less tolerant of column names or cell format|
+|[Temporary Table Query]()|"Upload clipboard tabular data or up to 100 files to a temporary table and invoke a query on it|Can handle larger volume of files; data persists for a limited time then auto-deletes|Max of 100 files; Parsing is less tolerant of column names or cell format|
