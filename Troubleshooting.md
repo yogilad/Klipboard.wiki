@@ -1,6 +1,6 @@
-# Installation Issues
+## Installation Issues
 
-## Setup is failing with an error about the installation location
+### Setup is failing with an error about the installation location
 
 Setup is implemented using a Microsoft ClickOnce installer published to a local directory. It may fail if the setup is triggered from a location different then the one originally used to install the program.
 
