@@ -94,6 +94,16 @@ Klipboard
 "CMT","2014-12-12T01:10:12Z","2014-12-12T01:10:45Z","1","0.1","-73.961684","40.714391","1","N","-73.961204","40.715559","CRD","2.5","0.5","0.5","1.05","0","4.55"
 ```
 
+### Querying a table from a CSV file 
+* Download the [nyc_taxi.csv]() file from samples data. 
+* Copy the file, then paste it to an inline query. 
+
+### Querying a table from Excel
+* Download the [nyc_taxi.csv]() file from samples data. 
+* Open the file using Excel
+* Press CTRL+A to select the entire sheet, press CTRL+C to copy it, then paste it to an inline query.
+* Try copying a few lines without the header row.
+* Try copying a few lines with the last line partially copied (will result in a failure)
 
 # Paste to Free Text Inline Query
 # Paste to External Data Query
