@@ -113,5 +113,18 @@ Klipboard
 * Try copying a few lines with the last line partially copied (will result in a failure)
 
 # Paste to Free Text Inline Query
+
+TODO
+1. Parse a free text sample in text box
+1. Parse json lines text in text box
+1. Show an example of KQL predefined parsing 
+
 # Paste to External Data Query
+
+TODO
+1. Parse a free text log
+1. Parse json lines text 
+1. Show an example of KQL predefined parsing 
+
 # Paste to Temporary Table
+Parse a large set of files to a temporary table (Download storm events as a sample)
