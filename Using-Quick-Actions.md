@@ -1,21 +1,8 @@
-# How Quick Actions Work
+# What Are Quick Actions
 Quick actions allow querying data placed in the clipboard quickly and without leaving making any substantial or long lasting changes to the Kusto Cluster you are querying against. Quick Actions are designed to run fast and require minimal interaction to operate.
 
 All quick actions end by invoking a query on the resulting data using the chosen query editor.
 Further processing is done in the query editor.
-
-Klipboard offers 4 quick actions to use:
-1. Pasting clipboard data to an Inline Query
-1. Pasting clipboard data to an Inline Free Text Query
-1. Pasting clipboard data to a External Data Query
-1. Pasting clipboard data to a Temporary Table Query
-
-### Before You Proceed!
-The below tutorial refers to sample data files. These files can be downloaded from the [SampleData]() folder in this Repository.
-
-Some samples were sources from publicly available stores including.
-* [Kusto Help Cluster](https://help.kusto.windows.net)
-* [LogApi/LogHub on Github](https://github.com/logpai/loghub)
 
 # Choosing the Quick Actions Target
 The top menu line shows the current content type placed in the Clipboard, and the target Kusto cluster and database.
@@ -29,7 +16,29 @@ If you wish to add a new cluster, do so from _Settings_.
 
 ![image](https://github.com/yogilad/Klipboard/assets/59868016/494d32fa-7232-41c2-9985-f03fe39d7199)
 
+# Invoking a Quick Action
+Copy a file, table or text data then Open Klipboard's menu and chose one of 4 quick actions to invoke.
+
+![image](https://github.com/yogilad/Klipboard/assets/59868016/52cfa018-7292-47ce-aa63-899125f7f143)
+
+Klipboard offers 4 quick actions to use:
+
+|Name|Action|Pros|Cons|
+|---|---|---|---|
+|[Inline Query]()||||
+|[Inline Free Text Query]()||||
+|[External Data Query]()||||
+|[Temporary Table Query]()||||
+
 # Paste to Inline Query
+
+### Before You Proceed!
+The below tutorial refers to sample data files. These files can be downloaded from the [SampleData]() folder in this Repository.
+
+Some samples were sources from publicly available stores including.
+* [Kusto Help Cluster](https://help.kusto.windows.net)
+* [LogApi/LogHub on Github](https://github.com/logpai/loghub)
+
 The Inline Query quick action converts the clipboard input into a [KQL datatable](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/datatableoperator?pivots=azuredataexplorer) and invokes a query on the resulting table.
 
 The input is expected to be tabular in nature, e.g. a CSV file or text data, or a table copied from Excel.
