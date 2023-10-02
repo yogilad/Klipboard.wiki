@@ -61,6 +61,7 @@ Here's the same logs reformatted into json lines format.
 {"Timestamp":"2015-10-18T18:06:06.1690000Z","Level":"INFO","Prcoess":"IPC Server handler 2 on 62270","Coponent":"org.apache.hadoop.mapred.TaskAttemptListenerImpl","Content":"Progress of TaskAttempt attempt_1445144423722_0020_m_000001_0 is : 0.37551183"}
 {"Timestamp":"2015-10-18T18:06:06.2940000Z","Level":"INFO","Prcoess":"IPC Server handler 18 on 62270","Coponent":"org.apache.hadoop.mapred.TaskAttemptListenerImpl","Content":"Progress of TaskAttempt attempt_1445144423722_0020_m_000002_0 is : 0.38137424"}
 ```
+
 * In the resulting KQL Query replace the `| take 100` KQL line with the below KQL snippet, and run the query again. 
 * Try filtering in all warning and error lines.
 
