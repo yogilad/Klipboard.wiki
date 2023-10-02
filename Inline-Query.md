@@ -70,11 +70,17 @@ Klipboard
 ```
 
 ## Querying a Table from a CSV File
-* Download the [nyc_taxi.csv]() file from [SampleData]() folder in this Repository.
-* Copy the file, then paste it to an inline query. 
+* Download the [snp.csv]() file from [SampleData]() folder in this Repository.
+* Copy the file, then paste it to an inline query.
+* Replace the `| take 100` KQL line with the below KQL snippet and re-run the query
+
+```KQL
+| project-away Volume
+| render timechart 
+```
 
 ## Querying a Table from Excel
-* Download the [nyc_taxi.csv]() file from [SampleData]() folder in this Repository. 
+* Download the [snp.csv]() file from [SampleData]() folder in this Repository.
 * Open the file using Excel
 * Press CTRL+A to select the entire sheet, press CTRL+C to copy it, then paste it to an inline query.
 * Try copying a few lines without the header row.
