@@ -5,7 +5,9 @@ TODO
 1. Parse json lines text in text box
 1. Show an example of KQL predefined parsing 
 
-Hadop Log Snippet taken from [LogApi/LogHub on GitHub](https://github.com/logpai/loghub/tree/master/Hadoop)
+* Copy the below text logs, then use Klipboard to paste them to a free text query
+
+Hadoop Log Snippet taken from [LogApi/LogHub on GitHub](https://github.com/logpai/loghub/tree/master/Hadoop)
 ```Log
 2015-10-18 18:04:50,208 INFO [AsyncDispatcher event handler] org.apache.hadoop.mapreduce.v2.app.job.impl.TaskAttemptImpl: attempt_1445144423722_0020_m_000003_0 TaskAttempt Transitioned from RUNNING to SUCCESS_CONTAINER_CLEANUP
 2015-10-18 18:04:50,208 INFO [ContainerLauncher #0] org.apache.hadoop.mapreduce.v2.app.launcher.ContainerLauncherImpl: Processing the event EventType: CONTAINER_REMOTE_CLEANUP for container container_1445144423722_0020_01_000005 taskAttempt attempt_1445144423722_0020_m_000003_0
@@ -20,4 +22,12 @@ Hadop Log Snippet taken from [LogApi/LogHub on GitHub](https://github.com/logpai
 2015-10-18 18:06:05,934 ERROR [RMCommunicator Allocator] org.apache.hadoop.mapreduce.v2.app.rm.RMContainerAllocator: ERROR IN CONTACTING RM. 
 2015-10-18 18:06:06,169 INFO [IPC Server handler 2 on 62270] org.apache.hadoop.mapred.TaskAttemptListenerImpl: Progress of TaskAttempt attempt_1445144423722_0020_m_000001_0 is : 0.37551183
 2015-10-18 18:06:06,294 INFO [IPC Server handler 18 on 62270] org.apache.hadoop.mapred.TaskAttemptListenerImpl: Progress of TaskAttempt attempt_1445144423722_0020_m_000002_0 is : 0.38137424
+```
+
+* In the resulting KQL Query replace the `| take 100` KQL line with the below KQL snippet, and run the query again
+```KQL
+| parse Line with Timestamp:string "," Millisecond:string " " Level:string " [" Prcoess:string "] " Coponent:string ": " Content:string
+| extend Timestamp = strcat(Timestamp, ".", Millisecond)
+| extend Timestamp = todatetime(Timestamp)
+| project-away Line, Millisecond
 ```
