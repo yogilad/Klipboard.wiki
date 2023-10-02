@@ -1,10 +1,11 @@
-# Paste to Free Text Inline Query
+## Paste to Free Text Inline Query
 
 TODO
 1. Parse a free text sample in text box
 1. Parse json lines text in text box
 1. Show an example of KQL predefined parsing 
 
+### Parsing Free Text into a Table 
 * Copy the below text logs, then use Klipboard to paste them to a free text query
 
 Hadoop Log Snippet taken from [LogApi/LogHub on GitHub](https://github.com/logpai/loghub/tree/master/Hadoop)
@@ -30,4 +31,9 @@ Hadoop Log Snippet taken from [LogApi/LogHub on GitHub](https://github.com/logpa
 | extend Timestamp = strcat(Timestamp, ".", Millisecond)
 | extend Timestamp = todatetime(Timestamp)
 | project-away Line, Millisecond
+```
+
+### Parsing JSON data to a Table
+
+```Json
 ```
