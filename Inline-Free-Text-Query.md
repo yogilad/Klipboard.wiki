@@ -30,6 +30,7 @@ _Hadoop Log Snippet taken from [LogApi/LogHub on GitHub](https://github.com/logp
 2015-10-18 18:06:06,294 INFO [IPC Server handler 18 on 62270] org.apache.hadoop.mapred.TaskAttemptListenerImpl: Progress of TaskAttempt attempt_1445144423722_0020_m_000002_0 is : 0.38137424
 ```
 
+* Save the sample to a file with a `.log` suffix. Copy the file and run the free text query on it.
 * In the resulting KQL Query replace the `| take 100` KQL line with the below KQL snippet, and run the query again. 
 * Try filtering in all warning and error lines.
 ```KQL
