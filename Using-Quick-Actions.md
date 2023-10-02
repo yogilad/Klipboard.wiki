@@ -22,10 +22,9 @@ Copy a file, table or text data then Open Klipboard's menu and chose one of 4 qu
 ![image](https://github.com/yogilad/Klipboard/assets/59868016/52cfa018-7292-47ce-aa63-899125f7f143)
 
 Klipboard offers 4 quick actions to use:
-
-|Name|Action|Pros|Cons|
+| **Name** | **Action** | **Pros** | **Limits** |
 |---|---|---|---|
-|[Inline Query](https://github.com/yogilad/Klipboard/wiki/Inline-Query)|Invoke a datatable query on one small file or 60KB of clipboard data structured as a table|Column name tolerant; Value Format tolerant|Size limits; Verbose result|
-|[Inline Free Text Query](https://github.com/yogilad/Klipboard/wiki/Inline-Free-Text-Query)|Invoke a query on one small file or 60KB of clipboard containing unstructured text|Convenient on small data sets; Allows in-query parsing using KQL|Size limits; Verbose result|
-|[External Data Query](https://github.com/yogilad/Klipboard/wiki/External-Data-Query)|Upload clipboard tabular data , free text or a single file to a blob and invoke a an external data query on it|No Size restriction|Single File; Parsing is less tolerant of column names or cell format|
-|[Temporary Table Query](https://github.com/yogilad/Klipboard/wiki/Temporary-Table-Query)|"Upload clipboard tabular data or up to 100 files to a temporary table and invoke a query on it|Can handle larger volume of files; data persists for a limited time then auto-deletes|Max of 100 files; Parsing is less tolerant of column names or cell format|
+| [Inline Query](https://github.com/yogilad/Klipboard/wiki/Inline-Query) | Converts the input into a KQL datatable and invokes a query on it | Column name tolerant; Value Format tolerant | Data must be structured; Input Size is limited to around 60KB |
+| [Inline Free Text Query](https://github.com/yogilad/Klipboard/wiki/Inline-Free-Text-Query) | Converts the input into a text lines KQL datatable and invokes a query on it | Convenient on small data sets; Allows in-query parsing using KQL | Input Size is limited to around 60KB; Resulting query is verbose |
+| [External Data Query](https://github.com/yogilad/Klipboard/wiki/External-Data-Query) | Upload the input to a blob and invokes an external data query on it | No Size restriction in input text or table data | Multiple Files are not supported; Parsing is less tolerant of column names or cell format |
+| [Temporary Table Query](https://github.com/yogilad/Klipboard/wiki/Temporary-Table-Query) | Upload input to a temporary table and invoke a query on it | Can handle larger volume of files; data persists for a limited time then auto-deletes | Up to 100 files; Parsing is less tolerant of column names or cell format |
