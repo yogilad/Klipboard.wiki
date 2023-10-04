@@ -8,12 +8,6 @@ The input is expected to be tabular in nature, e.g. a CSV file or text data, or 
 >
 > External Data Query allows bypassing this size limitation in some cases.
 
-> Note!
-> 
-> * Parsing tables copied from other office applications such as Word or Outlook may fail if the table cells contain tabs or newline characters (which is the case more often then not).
-> * Web page tables can be represented in mutliple ways, so parsing may not always succeed.
-> * Parsing may also fail if amount of columns in all rows is not the same.
-
 ## Querying a Table from HTML
 Give the below sample a try! 
 
@@ -48,6 +42,12 @@ Klipboard
 ```
 
 * Try selecting the last row partially. This will result in a failure notification.
+
+
+> Note!
+> 
+> * Web page tables can be represented in mutliple ways, so parsing may not always succeed.
+> * Parsing may also fail if amount of copied columns is not the same for all rows.
 
 ## Querying a Table from CSV Text
 
@@ -85,3 +85,9 @@ Klipboard
 * Press CTRL+A to select the entire sheet, press CTRL+C to copy it, then paste it to an inline query.
 * Try copying a few lines without the header row.
 * Try copying a few lines with the last line partially copied (will result in a failure)
+
+
+> Note!
+> 
+> * Parsing tables copied from other office applications such as Word or Outlook may fail if the table cells contain tabs or newline characters (which is the case more often then not).
+> * Parsing may also fail if amount of copied columns is not the same for all rows.
