@@ -1,5 +1,3 @@
-## Paste to Free Text Inline Query
-
 The Free Text Inline Query is useful when handling text data that is not tabular, yet has a structure.
 Two common examples for such scenarios are log lines and json objects.
 
