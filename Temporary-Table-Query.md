@@ -26,7 +26,7 @@ The disadvantage of temporary table query are similar to those of external data 
 Much like with Inline Query, you can use temporary table query with a table copied from a Web page or Excel, tabular or JSON Text, or a file in any format supported by Kusto.
 
 ## Using the Temporary Table Query
-Download **and unzip** the file [StormEvents.zip]() from [SampleData]() folder in this Repository. You should now have a folder named _StormEvents_ containing 5 _csv_ files.
+Download **and unzip** the file [StormEvents.zip](https://github.com/yogilad/Klipboard/blob/main/SampleData/StormEvents.zip) from [SampleData](https://github.com/yogilad/Klipboard/tree/main/SampleData) folder in this Repository. You should now have a folder named _StormEvents_ containing 5 _csv_ files.
 
 Much like with external data query, when using the temporary table query, a sub menu option is available to indicate whether the input data includes a header row or not.
 ![image](https://github.com/yogilad/Klipboard/assets/59868016/47c582db-4647-41a4-bf3c-2f2cd1dd5990)
@@ -52,7 +52,7 @@ Much like with external data query, when using the temporary table query, a sub 
 .drop table ['KlipboardTempTable_20231005_004459_ff599262']
 ```
 
-Download the file [Hepatitis B (HepB3) Immunization coverage estimates by country.csv]() from [SampleData]() folder in this Repository.
+Download the file [Hepatitis B (HepB3) Immunization coverage estimates by country.csv](https://github.com/yogilad/Klipboard/blob/main/SampleData/Hepatitis%20B%20(HepB3)%20Immunization%20coverage%20estimates%20by%20country.csv) from [SampleData](https://github.com/yogilad/Klipboard/tree/main/SampleData) folder in this Repository.
 * Ingest the data to a temporary table. This time choose _First Row is Header_. Note the column names in the query response.
 
 ## Try More Examples
