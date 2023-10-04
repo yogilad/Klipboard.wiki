@@ -70,7 +70,7 @@ Klipboard
 ```
 
 ## Querying a Table from a CSV File
-* Download the [snp.csv]() file from [SampleData]() folder in this Repository.
+* Download the [snp.csv](https://github.com/yogilad/Klipboard/blob/main/SampleData/snp.csv) file from [SampleData](https://github.com/yogilad/Klipboard/tree/main/SampleData) folder in this Repository.
 * Copy the file, then paste it to an inline query.
 * Replace the `| take 100` KQL line with the below KQL snippet and re-run the query
 
@@ -80,7 +80,7 @@ Klipboard
 ```
 
 ## Querying a Table from Excel
-* Download the [snp.csv]() file from [SampleData]() folder in this Repository.
+* Download the [snp.csv](https://github.com/yogilad/Klipboard/blob/main/SampleData/snp.csv) file from [SampleData](https://github.com/yogilad/Klipboard/tree/main/SampleData) folder in this Repository.
 * Open the file using Excel
 * Press CTRL+A to select the entire sheet, press CTRL+C to copy it, then paste it to an inline query.
 * Try copying a few lines without the header row.
