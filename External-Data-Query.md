@@ -13,7 +13,7 @@ The disadvantage of external data query the data is not pre-processed before que
 
 Much like with Inline Query, you can use external data query with a table copied from a Web page or Excel, tabular or JSON Text, or a file in any format supported by Kusto.
 
-## Using the External Table Query
+## Using the External Data Query
 Download the file [Hadoop_2k.log_structured.csv]() from [SampleData]() folder in this Repository:
 
 When using the External table query, a sub menu option is available to indicate whether the input data includes a header row or not.
