@@ -43,7 +43,7 @@ Klipboard
 let Klipboard =
 externaldata(['Column1']:long, ['Column2']:datetime, ['Column3']:string, ['Column4']:string, ['Column5']:string, ['Column6']:string, ['Column7']:string, ['Column8']:string, ['Column9']:string)
 [
- 'https://vj2virtualengines.blob.core.windows.net/67cb6469-43e7-414f-9263-a92bd57ea559-temp-20231004/Klipboard_Text_20231005_001859_0594ddc7.txt.zip' h'?sv=2021-08-06&st=2023-10-04T21%3A14%3A00Z&se=2023-10-05T21%3A19%3A00Z&sr=c&sp=rwdl&sig=y%2F%2BqghUA%2Ff16XsgYySTdclsS17aWQ%2BUP2CsRK1LZw2c%3D'
+ 'https://vj2virtualengines.blob.core.windows.net/67cb6469-43e7-414f-9263-a92bd57ea559-temp-20231004/Klipboard_Text_20231005_001859_0594ddc7.txt.zip' h'******'
 ]
 with(format = 'csv', ignoreFirstRecord = False);
 Klipboard
