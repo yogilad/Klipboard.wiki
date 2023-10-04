@@ -1,5 +1,5 @@
-Temporary Table Data Query works by uploading the content of the clipboard to an auto generated temporary table and invoking a query on the table.
-It does so by, 
+Temporary Table Query works by uploading the content of the clipboard to an auto-generated temporary table and invoking a query on the table.
+It does so in the following manner, 
 * Uploading a clipboard table, text or the first file to a blob on the Kusto cluster temporary storage
 * Running a schema detection operation on the uploaded data
 * Using the resulting schema to create a table **with a 3 day auto delete policy** (hence the "temporary") 
@@ -23,7 +23,7 @@ The disadvantage of temporary table query are similar to those of external data 
 > 
 > Klipboard does process the result of schema detection operations, replacing disallowed column-name characters with underscores.
 
-Much like with Inline Query, you can use external data query with a table copied from a Web page or Excel, tabular or JSON Text, or a file in any format supported by Kusto.
+Much like with Inline Query, you can use temporary table query with a table copied from a Web page or Excel, tabular or JSON Text, or a file in any format supported by Kusto.
 
 ## Using the Temporary Table Query
 Download **and unzip** the file [StormEvents.zip]() from [SampleData]() folder in this Repository. You should now have a folder named _StormEvents_ containing 5 _csv_ files.
@@ -52,11 +52,9 @@ Much like with external data query, when using the temporary table query, a sub 
 .drop table ['KlipboardTempTable_20231005_004459_ff599262']
 ```
 
-* As with the other commands, you can query tables copied from Excel or Web Pages, CSV Text or Free Text and single files.
-* You can choose _First Row is Header_ if your files contain a header row.
+Download the file [Hepatitis B (HepB3) Immunization coverage estimates by country.csv]() from [SampleData]() folder in this Repository.
+* Ingest the data to a temporary table. This time choose _First Row is Header_. Note the column names in the query response.
 
 ## Try More Examples
 * Go back to the Free Text tutorial and try copying json content.
 * Go back to the Free Text tutorial and try copying free text content.
-* Download [Hepatitis B (HepB3) Immunization coverage estimates by country.csv]() from [SampleData] and try querying it.
-* Download [Hepatitis B (HepB3) Immunization coverage estimates by country.zip]() from [SampleData] and try querying it **without unzipping it**.
