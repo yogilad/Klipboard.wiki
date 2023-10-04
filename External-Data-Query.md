@@ -16,7 +16,7 @@ Much like with Inline Query, you can use external data query with a table copied
 ## Using the External Data Query
 Download the file [Hadoop_2k.log_structured.csv]() from [SampleData]() folder in this Repository:
 
-When using the External table query, a sub menu option is available to indicate whether the input data includes a header row or not.
+When using the external data query, a sub menu option is available to indicate whether the input data includes a header row or not.
 ![image](https://github.com/yogilad/Klipboard/assets/59868016/baf3fbf6-4294-4718-a672-b7ad17516db3)
 
 * Copy _Hadoop_2k.log_structured.csv_, click on _Paste to External Query_ and choose _First Row is Header_.
