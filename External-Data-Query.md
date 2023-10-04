@@ -14,7 +14,7 @@ The disadvantage of external data query the data is not pre-processed before que
 Much like with Inline Query, you can use external data query with a table copied from a Web page or Excel, tabular or JSON Text, or a file in any format supported by Kusto.
 
 ## Using the External Data Query
-Download the file [Hadoop_2k.log_structured.csv]() from [SampleData]() folder in this Repository:
+Download the file [Hadoop_2k.log_structured.csv](https://github.com/yogilad/Klipboard/blob/main/SampleData/Hadoop_2k.log_structured.csv) from [SampleData](https://github.com/yogilad/Klipboard/tree/main/SampleData) folder in this Repository:
 
 When using the external data query, a sub menu option is available to indicate whether the input data includes a header row or not.
 ![image](https://github.com/yogilad/Klipboard/assets/59868016/baf3fbf6-4294-4718-a672-b7ad17516db3)
@@ -53,5 +53,5 @@ Klipboard
 ## Try More Examples
 * Go back to the Free Text tutorial and try copying json content.
 * Go back to the Free Text tutorial and try copying free text content.
-* Download [Hepatitis B (HepB3) Immunization coverage estimates by country.csv]() from [SampleData] and try querying it.
-* Download [Hepatitis B (HepB3) Immunization coverage estimates by country.zip]() from [SampleData] and try querying it **without unzipping it**.
+* Download [Hepatitis B (HepB3) Immunization coverage estimates by country.csv](https://github.com/yogilad/Klipboard/blob/main/SampleData/Hepatitis%20B%20(HepB3)%20Immunization%20coverage%20estimates%20by%20country.csv) from [SampleData](https://github.com/yogilad/Klipboard/tree/main/SampleData) and try querying it.
+* Download [Hepatitis B (HepB3) Immunization coverage estimates by country.zip[]() ](https://github.com/yogilad/Klipboard/blob/main/SampleData/Hepatitis%20B%20(HepB3)%20Immunization%20coverage%20estimates%20by%20country.zip)from [SampleData](https://github.com/yogilad/Klipboard/tree/main/SampleData) and try querying it **without unzipping it**.
