@@ -2,7 +2,7 @@
 Download the application from [Klipboard's GitHub Release Page](https://github.com/yogilad/Klipboard/releases)
 You can choose to install Klipboard in two ways: 
 * As a ready-to-run EXE file
-* As an installation
+* As an installation (coming soon)
 
 > Note!
 >
@@ -15,7 +15,7 @@ You can choose to install Klipboard in two ways:
 1. Unzip the directory and place it in your preferred location
 1. Open the directory and launch `Klipboard.exe`
 
-## Setup Installation
+## Setup Installation (coming soon)
 1. Download `Klipboard_Setup.zip`
 1. Unzip the directory 
 1. Open the directory and launch `setup.exe`
@@ -26,16 +26,8 @@ You can choose to install Klipboard in two ways:
 * Click the menu item to go to the download page 
 * Follow the same instructions above matching your existing install mode
 
-> Note! 
->
-> Setup is implemented using Microsoft ClickOnce published to a local directory. It may fail if the setup is triggered from a location different then the one originally used to install the program.
-> 
-> If you run into an error message as shown below, the quickest solution to resolve this is to uninstall the application and reinstall it. 
-> The configuration file saving Klipboard settings will not be reset by this workaround.
->
-> ![image](https://github.com/yogilad/Klipboard/assets/59868016/8d256af3-2dc7-4c9a-8600-26d5319e1370)
-
 # When Using For the First Time
+
 ## Setup the Kusto Cluster to Use
 1. Lunch the application
 1. Right click the application tray icon and choose the _Settings_ menu
