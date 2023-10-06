@@ -2,7 +2,7 @@
 Download the application from [Klipboard's GitHub Release Page](https://github.com/yogilad/Klipboard/releases)
 You can choose to install Klipboard in two ways: 
 * As a ready-to-run EXE file
-* As an installation (coming soon)
+* As an MSI installation 
 
 > Note!
 >
@@ -15,11 +15,9 @@ You can choose to install Klipboard in two ways:
 1. Unzip the directory and place it in your preferred location
 1. Open the directory and launch `Klipboard.exe`
 
-## Setup Installation (coming soon)
-1. Download `Klipboard_Setup.zip`
-1. Unzip the directory 
-1. Open the directory and launch `setup.exe`
-1. Wait for setup complete, then launch Klipboard from the windows Start menu
+## MSI Installation
+1. Download and run `KlipboardSetup.msi`
+1. Follow the instructions
 
 ## Updating Klipboard
 * If there's a new version, a notice will show up in Klipboard's tray icon menu
