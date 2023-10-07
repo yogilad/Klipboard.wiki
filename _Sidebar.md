@@ -1,4 +1,4 @@
-# [Welcome To Klipboard](https://github.com/yogilad/Klipboard/wiki)
+# [Welcome to Klipboard](https://github.com/yogilad/Klipboard/wiki)
 # [Quick Start Guide](https://github.com/yogilad/Klipboard/wiki/Quick-Start-Guide)
 # [Using-Quick Actions](https://github.com/yogilad/Klipboard/wiki/Using-Quick-Actions)
 ### [Inline Query](https://github.com/yogilad/Klipboard/wiki/Inline-Query)
