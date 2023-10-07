@@ -2,22 +2,26 @@
 Download the application from [Klipboard's GitHub Release Page](https://github.com/yogilad/Klipboard/releases)
 You can choose to install Klipboard in two ways: 
 * As a ready-to-run EXE file
-* As an MSI installation 
+* As an installation 
 
-> Note!
+> **IMPORTANT!**
 >
-> The application is currently not signed. When you install or run it for the first time you will see a notification about the publisher not being recognized. You can dismiss this message and continue.
+> **The application is currently not signed.** When you install or run it for the first time you will see a notification about the publisher not being recognized.
 >
-> Klipborad is an open source utility. If you have concerns about the security of the application, feel free to compile the source code yourself.
+> Klipborad is an open source utility. If you have concerns about the security of the application, feel free to review and compile the source code yourself. Otherwise, dismiss the warning and install or run the app.
 
 ## Ready-To-Run Installtion
 1. Download `Klipboard.zip`
 1. Unzip the directory and place it in your preferred location
 1. Open the directory and launch `Klipboard.exe`
 
-## MSI Installation
-1. Download and run `KlipboardSetup.msi`
-1. Follow the instructions
+## Installation
+1. Download and unpack `KlipboardSetup.zip`
+1. You will find 2 installers there, `setup.exe` and `KlipboardSetup.msi`
+1. Click on `setup.exe`
+1. If prompted to install _.net runtime_, confirm and wait for the .net setup to complete
+1. When prompted to install _Klipboard_ confirm and wait for the setup to complete
+1. Click the desktop or start-menu shortcut to run the application
 
 ## Updating Klipboard
 * If there's a new version, a notice will show up in Klipboard's tray icon menu
