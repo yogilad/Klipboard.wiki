@@ -77,3 +77,8 @@ You can configure Klipboard to automatically append free-text quick action queri
 * Click _Save_
 
 ![image](https://github.com/yogilad/Klipboard/assets/59868016/e3125282-de01-4bc8-86af-95a87bc6f87a)
+
+## Related Topics
+* [Inline Query](https://github.com/yogilad/Klipboard/wiki/Inline-Query)
+* [External Data Query](https://github.com/yogilad/Klipboard/wiki/External-Data-Query)
+* [Temporary Table Query](https://github.com/yogilad/Klipboard/wiki/Temporary-Table-Query)
