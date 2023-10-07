@@ -91,3 +91,8 @@ Klipboard
 > 
 > * Parsing tables copied from other office applications such as Word or Outlook may fail if the table cells contain tabs or newline characters (which is the case more often then not).
 > * Parsing may also fail if amount of copied columns is not the same for all rows.
+
+## Related Topics
+* [Inline Free Text Query](https://github.com/yogilad/Klipboard/wiki/Inline-Free-Text-Query)
+* [External Data Query](https://github.com/yogilad/Klipboard/wiki/External-Data-Query)
+* [Temporary Table Query](https://github.com/yogilad/Klipboard/wiki/Temporary-Table-Query)
