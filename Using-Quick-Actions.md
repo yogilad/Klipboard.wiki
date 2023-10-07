@@ -28,3 +28,9 @@ Klipboard offers 4 quick actions to use:
 | [Inline Free Text Query](https://github.com/yogilad/Klipboard/wiki/Inline-Free-Text-Query) | Converts the input into a text lines KQL datatable and invokes a query on it | Convenient on small data sets; Allows in-query parsing using KQL | Input Size is limited to around 60KB; Resulting query is verbose |
 | [External Data Query](https://github.com/yogilad/Klipboard/wiki/External-Data-Query) | Upload the input to a blob and invokes an external data query on it | No Size restriction in input text or table data | Multiple Files are not supported; Parsing is less tolerant of column names or cell format |
 | [Temporary Table Query](https://github.com/yogilad/Klipboard/wiki/Temporary-Table-Query) | Upload input to a temporary table and invoke a query on it | Can handle larger volume of files; data persists for a limited time then auto-deletes | Up to 100 files; Parsing is less tolerant of column names or cell format |
+
+## Next Steps
+* [Inline Query](https://github.com/yogilad/Klipboard/wiki/Inline-Query)
+* [Inline Free Text Query](https://github.com/yogilad/Klipboard/wiki/Inline-Free-Text-Query)
+* [External Data Query](https://github.com/yogilad/Klipboard/wiki/External-Data-Query)
+* [Temporary Table Query](https://github.com/yogilad/Klipboard/wiki/Temporary-Table-Query)
