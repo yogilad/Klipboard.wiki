@@ -58,3 +58,8 @@ Download the file [Hepatitis B (HepB3) Immunization coverage estimates by countr
 ## Try More Examples
 * Go back to the Free Text tutorial and try copying json content.
 * Go back to the Free Text tutorial and try copying free text content.
+
+## Related Topics
+* [Inline Query](https://github.com/yogilad/Klipboard/wiki/Inline-Query)
+* [Inline Free Text Query](https://github.com/yogilad/Klipboard/wiki/Inline-Free-Text-Query)
+* [External Data Query](https://github.com/yogilad/Klipboard/wiki/External-Data-Query)
