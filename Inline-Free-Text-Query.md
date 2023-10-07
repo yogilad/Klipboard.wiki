@@ -8,7 +8,7 @@ KQL can be then used to break the text line into individual columns with differe
 >
 > Free Text Processing is not limited to this form of Quick Action. External Data and Temporary Table quick actions will also present this format if triggered on files with an unrecognized structured data suffix such as _.txt_ or _.log_.
 
-### Parsing Free Text into a Table 
+## Parsing Free Text into a Table 
 * Copy the below text logs, then use Klipboard to paste them to a free text query
 
 _Hadoop Log Snippet taken from [LogApi/LogHub on GitHub](https://github.com/logpai/loghub/tree/master/Hadoop)_
@@ -38,7 +38,7 @@ _Hadoop Log Snippet taken from [LogApi/LogHub on GitHub](https://github.com/logp
 | project-away Line, Millisecond
 ```
 
-### Parsing JSON data to a Table
+## Parsing JSON data to a Table
 
 Here's the same logs reformatted into json lines format.
 
@@ -68,7 +68,7 @@ Here's the same logs reformatted into json lines format.
 | evaluate bag_unpack(Line)
 ```
 
-### Set a Predefined Free Text Parsing Macro
+## Set a Predefined Free Text Parsing Macro
 You can configure Klipboard to automatically append free-text quick action queries with a predefined KQL macro. This is useful when working with a text or files with a common structure.
 
 * Create and test your macro KQL 
