@@ -53,3 +53,8 @@ If you wish Klipboard to start automatically when Windows starts, check the _Sta
 * Paste the data you placed in the clipboard to any of the query or store options
 * The app will process the data you placed in the clipboard, then launch the chosen Query Editor to view the result
 * Any errors or notifications will appear in the Windows notification tray
+
+## Next Steps
+* [Using-Quick Actions](https://github.com/yogilad/Klipboard/wiki/Using-Quick-Actions)
+* [Mass Ingestion](https://github.com/yogilad/Klipboard/wiki/Mass-Ingestion)
+
