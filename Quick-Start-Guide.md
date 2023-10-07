@@ -1,14 +1,14 @@
-# Install Klipboard on Your Windows PC
-Download the application from [Klipboard's GitHub Release Page](https://github.com/yogilad/Klipboard/releases)
-You can choose to install Klipboard in two ways: 
-* As a ready-to-run EXE file
-* As an installation 
-
 > **IMPORTANT!**
 >
 > **The application is currently not signed.** When you install or run it for the first time you will see a notification about the publisher not being recognized.
 >
 > Klipborad is an open source utility. If you have concerns about the security of the application, feel free to review and compile the source code yourself. Otherwise, dismiss the warning and install or run the app.
+
+# Install Klipboard on Your Windows PC
+Download the application from [Klipboard's GitHub Release Page](https://github.com/yogilad/Klipboard/releases)
+You can choose to install Klipboard in two ways: 
+* As a ready-to-run EXE file
+* As an installation 
 
 ## Ready-To-Run Installtion
 1. Download `Klipboard.zip`
