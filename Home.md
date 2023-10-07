@@ -32,9 +32,3 @@ Be sure to only copy the table itself and not the surrounding content. Please mi
 ### Query Free Text
 Easily query unstructured text with Kusto. Copy any multiline text or text file to parse and query it with Kusto.
 If the data you commonly query has a fixed structure, you can set a Quick Actions predefined KQL to parse the data with.
-
-## Planned Features
-* Queued, Direct and Streaming ingestion of data to existing or new tables.
-* Multi platform support with .NET MAUI
-* Ingestion Improvements: Ingestion Tags, Creation Time, file name and extension filtering.
-* Mapping file extensions to data formats or free parsing rules.
