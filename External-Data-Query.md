@@ -55,3 +55,8 @@ Klipboard
 * Go back to the Free Text tutorial and try copying free text content.
 * Download [Hepatitis B (HepB3) Immunization coverage estimates by country.csv](https://github.com/yogilad/Klipboard/blob/main/SampleData/Hepatitis%20B%20(HepB3)%20Immunization%20coverage%20estimates%20by%20country.csv) from [SampleData](https://github.com/yogilad/Klipboard/tree/main/SampleData) and try querying it.
 * Download [Hepatitis B (HepB3) Immunization coverage estimates by country.zip[]() ](https://github.com/yogilad/Klipboard/blob/main/SampleData/Hepatitis%20B%20(HepB3)%20Immunization%20coverage%20estimates%20by%20country.zip)from [SampleData](https://github.com/yogilad/Klipboard/tree/main/SampleData) and try querying it **without unzipping it**.
+
+## Related Topics
+* [Inline Query](https://github.com/yogilad/Klipboard/wiki/Inline-Query)
+* [Inline Free Text Query](https://github.com/yogilad/Klipboard/wiki/Inline-Free-Text-Query)
+* [Temporary Table Query](https://github.com/yogilad/Klipboard/wiki/Temporary-Table-Query)
