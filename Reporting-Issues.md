@@ -9,3 +9,6 @@
 * Please accurately describe your problem.
 * If relevant and possible, please provide an example for the source data you ran into an issue with.
 * If relevant, please provide screenshots of the issue.
+* If the app malfunctions, please attach logs located in `\Users\<your user>\AppData\Local\Klipboard\Log\`.
+
+
