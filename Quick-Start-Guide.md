@@ -25,7 +25,8 @@ You can choose to install Klipboard in two ways:
 
 ### Updating Klipboard
 * If there's a new version, a notice will show up in Klipboard's tray icon menu
-* Click the menu item to go to the download page 
+* Click the menu item to go to the download page, and download the new version
+* Close Klipboard if it is running
 * Follow the same instructions above matching your existing install mode
 
 ## When Using For the First Time
