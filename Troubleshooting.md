@@ -14,7 +14,7 @@ As publicly signed certificates cost a lot of money, the application and its ins
 
 >Note!
 >
-> If you have concerns about the security of the application, feel free to review and compile the source code yourself.
+> If you have concerns about the security of the application, feel free to review, compile and run the source code yourself.
 
 * When you install or run Klipboard for the first time you will see a notification such as the below. 
 * In order to proceed, click on _More info_
