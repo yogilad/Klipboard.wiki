@@ -31,22 +31,28 @@ You can choose to install Klipboard in two ways:
 
 ## When Using For the First Time
 
-### Setup the Kusto Cluster to Use
+### Set a Kusto Cluster to Use
 1. Lunch the application
 1. Right click the application tray icon and choose the _Settings_ menu
 1. Insert your Kusto Cluster Url in _Connection Str_
 1. Insert the name of the database to work with in _Database_
 1. Click the _Add_ button
 
-### Setup the Default Query Editor
-The default query editor is [Kusto Web Explorer](https://dataexplorer.azure.com/).
-
-If you wish to use Kusto Explorer Desktop Application, choose the _Desktop_ option in _'Query Editor'_ drop down
-
-### Auto Start
-If you wish Klipboard to start automatically when Windows starts, check the _Start with Windows_ checkbox
+_Klipboard Settings Screen_
 
 ![image](https://github.com/yogilad/Klipboard/assets/59868016/b48c7205-954d-4ef5-a18b-fe788abc4701)
+
+### Change the Default Query Editor
+The default query editor is [Kusto Web Explorer](https://dataexplorer.azure.com/).
+In the app _Settings_ screen, choose the _Desktop_ option in the _'Query Editor'_ drop down to use Kusto Explorer Desktop Application instead.
+
+### Enable Auto Start
+In the app _Settings_ screen, check the _Start with Windows_ checkbox to start Klipboard automatically.
+
+### Windows User Experience Customization
+1. Keep the app icon visible in the Quick Lunch tray, by dragging the app icon from the quick-lunch overflow pane to the quick-lunch task bar.
+1. Add the app as a priority app to see notifications when _Do Not Disturb_ is on (see instructions [here](https://github.com/yogilad/Klipboard/wiki/Troubleshooting#quick-action-seem-not-to-run)).
+
 
 ## You Are Ready to Go
 * Copy a file, a table from Excel or a web page, structured text data or free text data.
