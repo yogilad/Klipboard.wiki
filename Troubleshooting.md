@@ -1,5 +1,5 @@
 ## Quick Action Seem Not To Run
-Quick actions use notifications to report errors. If an action does not seem to run in a reasonable time, check the notification center for any errors. 
+Quick actions use notifications to report progress and errors. If an action does not seem to run in a reasonable time, check the notification center for any errors. 
 
 Consider making Klipboard a priority app, so that notifications will not be reported to the notification center silently. 
 
