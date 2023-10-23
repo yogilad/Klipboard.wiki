@@ -5,7 +5,7 @@ Kilpboard aims to provide a simple and intuitive way for people to get insights 
 
 Klipboard runs in the System Tray. When clicked it will display a menu of actions that can be done with the content that is currently placed in the operating system clipboard.
 
-![image](https://github.com/yogilad/Klipboard/assets/59868016/0d07fddd-539b-492e-9ebb-506b89f2b2ac)
+![image](https://github.com/yogilad/Klipboard/assets/59868016/26995d0e-4bc0-4c36-abe9-80cc70a05413)
 
 ## What Can Klipboard Do 
 ### Query Anything With Ease 
