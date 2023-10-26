@@ -34,5 +34,6 @@ Easily query unstructured text with Kusto. Copy any multiline text or text file 
 If the data you commonly query has a fixed structure, you can set a Quick Actions predefined KQL to parse the data with.
 
 ## Next Steps 
+* [See What's New](https://github.com/yogilad/Klipboard/blob/main/ReleaseNotes.md)
 * [Quick Start Guide](https://github.com/yogilad/Klipboard/wiki/Quick-Start-Guide)
 
