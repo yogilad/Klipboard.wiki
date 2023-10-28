@@ -1,14 +1,14 @@
 ## Before You Start
-Klipboard is a free-to-use open-source utility.
 
-As publicly signed certificates cost a lot of money, the application and its installer are currently not signed. 
-
-When you install or run Klipboard for the first time you will see a notification urging caution. You can [dismiss the warning](https://github.com/yogilad/Klipboard/wiki/Troubleshooting#a-warning-shows-when-installing-or-running-klipboard-for-the-first-time) and proceed to install or run the app.
-
-
-> **Note!**
+> **IMPORTANT !**
 >
-> If you have concerns about the security of the application, feel free to review, compile and run the source code yourself.
+> The application and its installer are currently not signed.
+
+Klipboard is a free-to-use open-source utility, and certificates signed by trusted Certificate Authorities are costly.
+
+When you install Klipboard or run it for the first time, you will see a notification urging caution. You can [dismiss the warning](https://github.com/yogilad/Klipboard/wiki/Troubleshooting#a-warning-shows-when-installing-or-running-klipboard-for-the-first-time) and proceed to install or run the app.
+
+If you have concerns about the security of the application, feel free to review the source code and [compile and run Klipboard](https://github.com/yogilad/Klipboard/blob/main/Src/README.md) by yourself.
 
 ## Install Klipboard on Your Windows PC
 Download the application from [Klipboard's GitHub Release Page](https://github.com/yogilad/Klipboard/releases)
@@ -35,7 +35,7 @@ You can choose to install Klipboard in two ways:
 * Close Klipboard if it is running
 * Follow the same instructions above matching your existing install mode
 
-## When Using For the First Time
+## When Using Klipboard for the First Time
 
 ### Set a Kusto Cluster to Use
 1. Lunch the application
