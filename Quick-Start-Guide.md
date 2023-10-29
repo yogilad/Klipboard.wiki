@@ -8,7 +8,7 @@ Klipboard is a free-to-use open-source utility, and certificates signed by trust
 
 When you install Klipboard or run it for the first time, you will see a notification urging caution. You can [dismiss the warning](https://github.com/yogilad/Klipboard/wiki/Troubleshooting#a-warning-shows-when-installing-or-running-klipboard-for-the-first-time) and proceed to install or run the app.
 
-If you have concerns about the security of the application, feel free to review the source code and [compile and run Klipboard](https://github.com/yogilad/Klipboard/blob/main/Src/README.md) by yourself.
+If you have concerns about the security of the application, feel free to review the source code and then [compile and run Klipboard](https://github.com/yogilad/Klipboard/blob/main/Src/README.md) by yourself.
 
 ## Install Klipboard on Your Windows PC
 Download the application from [Klipboard's GitHub Release Page](https://github.com/yogilad/Klipboard/releases)
