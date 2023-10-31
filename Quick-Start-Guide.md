@@ -46,11 +46,13 @@ You can choose to install Klipboard in two ways:
 
 _Klipboard Settings Screen_
 
-![image](https://github.com/yogilad/Klipboard/assets/59868016/b48c7205-954d-4ef5-a18b-fe788abc4701)
+![image](https://github.com/yogilad/Klipboard/assets/59868016/559e30db-66a4-4591-8bd1-f2d248421f42)
 
-### Change the Default Query Editor
-The default query editor is [Kusto Web Explorer](https://dataexplorer.azure.com/).
-In the app _Settings_ screen, choose the _Desktop_ option in the _'Query Editor'_ drop down to use Kusto Explorer Desktop Application instead.
+### Change the Default Query Target
+The default query target is [Kusto Web Explorer](https://dataexplorer.azure.com/).
+In the app _Settings_ screen, 
+* Choose the _Desktop_ option in the _'Query Target'_ drop down to use Kusto Explorer Desktop Application instead.
+* Choose the _Clipboard_ option in the _'Query Target'_ drop down to copy the resulting query back to the clipboard.
 
 ### Enable Auto Start
 In the app _Settings_ screen, check the _Start with Windows_ checkbox to start Klipboard automatically.
