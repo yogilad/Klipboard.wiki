@@ -46,7 +46,7 @@ You can choose to install Klipboard in two ways:
 
 _Klipboard Settings Screen_
 
-![image](https://github.com/yogilad/Klipboard/assets/59868016/559e30db-66a4-4591-8bd1-f2d248421f42)
+![image](https://github.com/yogilad/Klipboard/assets/59868016/9ae1b367-82e8-4b7e-ba3f-6f1c33a1df75)
 
 ### Change the Default Query Target
 The default query target is [Kusto Web Explorer](https://dataexplorer.azure.com/).
