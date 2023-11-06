@@ -10,6 +10,15 @@ When you install Klipboard or run it for the first time, you will see a notifica
 
 If you have concerns about the security of the application, feel free to review the source code and then [compile and run Klipboard](https://github.com/yogilad/Klipboard/blob/main/Src/README.md) by yourself.
 
+## Get Kusto
+### Free Kusto
+* [Try Kusto for Free ](https://dataexplorer.azure.com/freecluster)
+* [Run a local copy of Kusto](https://learn.microsoft.com/en-us/azure/data-explorer/kusto-emulator-overview)
+
+### Paid Kusto
+* Azure Data Explorer (requires Azure subscription)
+* Fabric Realtime Analytics (requires Fabric account)
+
 ## Install Klipboard on Your Windows PC
 Download the application from [Klipboard's GitHub Release Page](https://github.com/yogilad/Klipboard/releases)
 You can choose to install Klipboard in two ways: 
