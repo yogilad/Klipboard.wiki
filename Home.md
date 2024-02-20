@@ -7,6 +7,9 @@ Klipboard runs in the System Tray. When clicked it will display a menu of action
 
 ![image](https://github.com/yogilad/Klipboard/assets/59868016/26995d0e-4bc0-4c36-abe9-80cc70a05413)
 
+* [See What's New](https://github.com/yogilad/Klipboard/blob/main/ReleaseNotes.md)
+* [Installation & Quick Start Guide](https://github.com/yogilad/Klipboard/wiki/Quick-Start-Guide)
+
 ## What Can Klipboard Do 
 ### Query Anything With Ease 
 Klipboard Quick Actions helps you run queries on **structured and unstructured** data without having to go through the trouble of creating tables and uploading data to them.
@@ -32,8 +35,3 @@ Be sure to only copy the table itself and not the surrounding content. Please mi
 ### Query Free Text
 Easily query unstructured text with Kusto. Copy any multiline text or text file to parse and query it with Kusto.
 If the data you commonly query has a fixed structure, you can set a Quick Actions predefined KQL to parse the data with.
-
-## Next Steps 
-* [See What's New](https://github.com/yogilad/Klipboard/blob/main/ReleaseNotes.md)
-* [Quick Start Guide](https://github.com/yogilad/Klipboard/wiki/Quick-Start-Guide)
-
